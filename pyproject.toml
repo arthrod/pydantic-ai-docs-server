@@ -1,0 +1,17 @@
+[project]
+name = "pydantic-ai-docs-server"
+version = "0.1.0"
+authors = [
+    { name="brickfrog", email="john.doe@example.com" }
+]
+description = "Simple MCP server for Pydantic AI docs"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["fastmcp", "pydantic", "GitPython", "Markdown"]
+
+[project.scripts]
+pydantic-ai-docs-server = "pydantic_docs_server.server:main_server_logic"
+
+[tool.setuptools]
+# py-modules = [] # Ensuring no accidental py_modules discovery
+packages = ["pydantic_ai_docs_server"]
